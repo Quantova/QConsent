@@ -141,3 +141,7 @@ QConsent signs with ML-DSA-65, the parameter set of the Module Lattice Digital S
 ## License
 
 Apache License 2.0 or MIT, at your option.
+
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
